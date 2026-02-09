@@ -1,0 +1,226 @@
+{
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI News",
+      "homepage": "https://openai.com/zh-Hans-CN/news/",
+      "adapter": "feed",
+      "feed_url": "https://openai.com/news/rss.xml",
+      "enabled": true,
+      "priority": 100,
+      "tags": ["llm", "product", "release"]
+    },
+    {
+      "id": "karpathy",
+      "name": "Andrej Karpathy",
+      "homepage": "https://karpathy.ai",
+      "adapter": "feed",
+      "feed_url": "https://karpathy.bearblog.dev/rss/",
+      "enabled": true,
+      "priority": 92,
+      "tags": ["llm", "观点", "认知"]
+    },
+    {
+      "id": "sam_altman",
+      "name": "Sam Altman Blog",
+      "homepage": "https://blog.samaltman.com/",
+      "adapter": "feed",
+      "feed_url": "https://blog.samaltman.com/posts.atom",
+      "enabled": true,
+      "priority": 95,
+      "tags": ["ai", "观点", "产品"]
+    },
+    {
+      "id": "greg_brockman",
+      "name": "Greg Brockman Blog",
+      "homepage": "https://blog.gregbrockman.com/",
+      "adapter": "feed",
+      "feed_url": "https://blog.gregbrockman.com/feed",
+      "enabled": true,
+      "priority": 88,
+      "tags": ["llm", "engineering", "观点"]
+    },
+    {
+      "id": "fchollet",
+      "name": "Francois Chollet",
+      "homepage": "https://fchollet.com/",
+      "adapter": "html",
+      "enabled": true,
+      "priority": 85,
+      "max_links": 80,
+      "detail_fetch_limit": 10,
+      "tags": ["论文", "观点", "认知"]
+    },
+    {
+      "id": "lilian_weng",
+      "name": "Lilian Weng",
+      "homepage": "https://lilianweng.github.io/",
+      "adapter": "feed",
+      "feed_url": "https://lilianweng.github.io/index.xml",
+      "enabled": true,
+      "priority": 90,
+      "tags": ["llm", "论文", "认知"]
+    },
+    {
+      "id": "colah",
+      "name": "Colah Blog",
+      "homepage": "https://colah.github.io/",
+      "adapter": "feed",
+      "feed_url": "https://colah.github.io/rss.xml",
+      "enabled": true,
+      "priority": 78,
+      "tags": ["认知", "可解释性", "论文"]
+    },
+    {
+      "id": "woj_medium",
+      "name": "Wojciech Zaremba Medium",
+      "homepage": "https://medium.com/@woj.zaremba",
+      "adapter": "feed",
+      "feed_url": "https://medium.com/feed/@woj.zaremba",
+      "enabled": true,
+      "priority": 80,
+      "tags": ["观点", "认知", "ai"]
+    },
+    {
+      "id": "mustafa_suleyman",
+      "name": "Mustafa Suleyman",
+      "homepage": "https://mustafa-suleyman.ai/",
+      "adapter": "html",
+      "enabled": true,
+      "priority": 86,
+      "max_links": 60,
+      "detail_fetch_limit": 8,
+      "tags": ["观点", "产品", "认知"]
+    },
+    {
+      "id": "deepmind_blog",
+      "name": "Google DeepMind Blog",
+      "homepage": "https://deepmind.google/blog/",
+      "adapter": "feed",
+      "feed_url": "https://deepmind.google/blog/rss.xml",
+      "enabled": true,
+      "priority": 96,
+      "tags": ["论文", "研究", "产品"]
+    },
+    {
+      "id": "dario_amodei",
+      "name": "Dario Amodei",
+      "homepage": "https://www.darioamodei.com/",
+      "adapter": "html",
+      "enabled": true,
+      "priority": 90,
+      "max_links": 40,
+      "detail_fetch_limit": 10,
+      "allow_header_last_modified_fallback": true,
+      "tags": ["观点", "政策", "认知"]
+    },
+    {
+      "id": "karina_nguyen",
+      "name": "Karina Nguyen",
+      "homepage": "https://karinanguyen.com/",
+      "adapter": "feed",
+      "feed_url": "https://karinanguyen.com/index.xml",
+      "enabled": true,
+      "priority": 82,
+      "tags": ["agent", "research", "paper"]
+    },
+    {
+      "id": "steipete",
+      "name": "Steipete Blog",
+      "homepage": "https://steipete.me/",
+      "adapter": "feed",
+      "feed_url": "https://steipete.me/rss.xml",
+      "enabled": true,
+      "priority": 84,
+      "tags": ["agent", "工程", "工具"]
+    },
+    {
+      "id": "simon_willison",
+      "name": "Simon Willison",
+      "homepage": "https://simonwillison.net/",
+      "adapter": "feed",
+      "feed_url": "https://simonwillison.net/atom/everything/",
+      "enabled": true,
+      "priority": 91,
+      "tags": ["llm", "工具", "观点"]
+    },
+    {
+      "id": "ai_hubtoday",
+      "name": "AI Hub Today",
+      "homepage": "https://ai.hubtoday.app/",
+      "adapter": "sitemap_html",
+      "sitemap_url": "https://ai.hubtoday.app/sitemap.xml",
+      "enabled": true,
+      "priority": 82,
+      "max_links": 120,
+      "detail_fetch_limit": 15,
+      "allow_external": true,
+      "tags": ["ai", "产品", "资讯"]
+    },
+    {
+      "id": "anthropic_research",
+      "name": "Anthropic Research",
+      "homepage": "https://www.anthropic.com/research",
+      "adapter": "html",
+      "enabled": true,
+      "priority": 97,
+      "max_links": 80,
+      "detail_fetch_limit": 12,
+      "tags": ["论文", "研究", "llm"]
+    },
+    {
+      "id": "tencent_hunyuan_research",
+      "name": "Tencent Hunyuan Research",
+      "homepage": "https://hy.tencent.com/research",
+      "adapter": "browser_html",
+      "enabled": true,
+      "priority": 88,
+      "max_links": 60,
+      "detail_fetch_limit": 8,
+      "tags": ["llm", "产品", "研究"]
+    },
+    {
+      "id": "hn_buzzing",
+      "name": "HN Buzzing",
+      "homepage": "https://hn.buzzing.cc/",
+      "adapter": "feed",
+      "feed_url": "https://hn.buzzing.cc/feed.xml",
+      "enabled": true,
+      "priority": 85,
+      "tags": ["hn", "ai", "community"]
+    },
+    {
+      "id": "baoyu_blog",
+      "name": "Baoyu Blog",
+      "homepage": "https://baoyu.io/blog",
+      "adapter": "feed",
+      "feed_url": "https://baoyu.io/feed.xml",
+      "enabled": true,
+      "priority": 83,
+      "tags": ["agent", "工具", "认知"]
+    },
+    {
+      "id": "1q43_blog",
+      "name": "1q43 Blog",
+      "homepage": "https://1q43.blog",
+      "adapter": "feed",
+      "feed_url": "https://1q43.blog/feed/",
+      "enabled": true,
+      "priority": 79,
+      "tags": ["ai", "观点", "认知"]
+    },
+    {
+      "id": "waytoagi_feishu_wiki",
+      "name": "WaytoAGI Feishu Wiki",
+      "homepage": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e",
+      "adapter": "browser_html",
+      "mode": "recent_7d_log",
+      "log_section_keywords": ["近 7 日更新日志", "近7日更新日志", "更新日志"],
+      "enabled": true,
+      "priority": 84,
+      "max_links": 80,
+      "detail_fetch_limit": 6,
+      "tags": ["agent", "工具", "实操"]
+    }
+  ]
+}

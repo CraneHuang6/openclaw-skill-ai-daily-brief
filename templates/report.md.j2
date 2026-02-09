@@ -1,0 +1,25 @@
+# AI日报｜{{ report_date }}
+
+- 生成时间：{{ generated_at_cn }}
+- 时间窗口：最近 {{ window_hours }} 小时
+- 抓取信源：{{ source_total }} 个
+- 抓取命中：{{ fetched_total }} 条
+- 24小时内候选：{{ in_window_total }} 条
+- 入选Top：{{ selected_total }} 条
+- 失败源：{{ failed_sources }} 个
+
+## 今日Top精选
+
+{{ top_section }}
+
+## 候选但未入选（24小时内）
+
+{{ candidates_section }}
+
+## 抓取但未纳入排序（缺发布时间）
+
+{{ unranked_section }}
+
+## 源健康状态
+
+{{ health_section }}

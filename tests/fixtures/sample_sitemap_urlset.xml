@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/posts/2026/02/08/a</loc>
+    <lastmod>2026-02-08T00:10:00Z</lastmod>
+  </url>
+  <url>
+    <loc>https://example.com/posts/2026/02/07/b</loc>
+    <lastmod>2026-02-07T13:10:00Z</lastmod>
+  </url>
+</urlset>

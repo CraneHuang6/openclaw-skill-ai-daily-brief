@@ -1,0 +1,69 @@
+{
+  "impact_weights": {
+    "source": 45,
+    "recency": 20,
+    "content_type": 25,
+    "heat": 10
+  },
+  "relevance_weights": {
+    "tool": 55,
+    "cognition": 45
+  },
+  "final_weights": {
+    "impact": 0.6,
+    "relevance": 0.4
+  },
+  "content_type_scores": {
+    "paper": 25,
+    "product": 23,
+    "opinion": 21,
+    "news": 18
+  },
+  "source_weights": {
+    "openai": 100,
+    "deepmind_blog": 98,
+    "anthropic_research": 97,
+    "sam_altman": 95,
+    "karpathy": 94,
+    "dario_amodei": 93,
+    "lilian_weng": 92,
+    "simon_willison": 91,
+    "tencent_hunyuan_research": 90,
+    "greg_brockman": 88,
+    "mustafa_suleyman": 86,
+    "steipete": 85,
+    "hn_buzzing": 84,
+    "baoyu_blog": 83,
+    "karina_nguyen": 82,
+    "ai_hubtoday": 81,
+    "fchollet": 80,
+    "woj_medium": 79,
+    "1q43_blog": 78,
+    "colah": 77,
+    "waytoagi_feishu_wiki": 76
+  },
+  "topic_keywords": [
+    "ai", "artificial intelligence", "人工智能", "llm", "language model", "大模型", "模型",
+    "gpt", "claude", "gemini", "agent", "智能体", "rag", "inference", "推理",
+    "论文", "paper", "research", "benchmark", "reasoning", "认知", "观点", "interpretability",
+    "tool", "工具", "workflow", "产品", "api", "fine-tuning", "alignment", "safety"
+  ],
+  "relevance_keywords": {
+    "tool": [
+      "tool", "工具", "workflow", "实操", "教程", "how to", "guide", "agent", "automation", "api", "sdk", "部署", "integration"
+    ],
+    "cognition": [
+      "观点", "认知", "思考", "essay", "analysis", "why", "interpretability", "alignment", "reasoning", "future", "趋势", "methodology"
+    ]
+  },
+  "action_suggestions": {
+    "paper": "阅读摘要并提炼1条可落地实验思路，判断是否可迁移到你的日常工作流。",
+    "product": "优先花15分钟试用核心功能，记录是否能直接提升信息收集或分析效率。",
+    "opinion": "提炼作者核心论点，写下你同意/不同意的1条判断并形成自己的行动原则。",
+    "news": "关注发布时间与后续迭代节奏，设定后续跟踪提醒避免错过关键更新。"
+  },
+  "thresholds": {
+    "min_topic_hits": 1,
+    "min_title_length": 6
+  }
+}
